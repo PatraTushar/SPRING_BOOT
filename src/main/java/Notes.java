@@ -17,9 +17,6 @@ public class Notes {
 
 
 
-
-
-
     /*
 
 
@@ -100,6 +97,44 @@ Injecting the required beans means providing the dependent bean objects to anoth
     Dependency Injection:-It means providing the required object (dependency) to another class instead of creating it manually using the new keyword.
 
     Inversion Of Control(IOC):-It is the process in which the responsibility of creating and managing objects (beans) is transferred from the programmer/developer to the Spring Framework.
+
+
+     */
+
+
+    /*
+
+    Maven is a build automation tool that is used to standardize our Java project and manage dependencies through a configuration file called pom.xml.
+
+Before Maven, as developers, we had to manually download the required JAR files and add them to our application's classpath.
+Because of this, developers had to spend more time on configuration rather than on the logical part of the application.
+
+With Maven, we just need to go to the Maven Repository website, copy the required dependency, and add it to the pom.xml file of our application.
+ Maven automatically downloads the required JAR files and manages the dependencies, which saves developers' time so they can
+  concentrate more on the logical part rather than the configuration part.
+
+     */
+
+
+
+    /*
+
+    Annotations:-"Annotations in Spring are metadata provided at the class, method, or field level that instruct the Spring container on how to configure,
+     create, manage, and inject beans automatically, reducing the need for XML configuration."
+
+
+    1) "@Configuration is an annotation used to indicate that a class contains bean definitions, and Spring should manage those beans inside the IoC container."
+
+    2)"@Bean is an annotation placed above a method, indicating that the method returns a bean and Spring should manage that bean inside the IoC container."
+
+    3)"@Component is an annotation used to mark a class as a Spring-managed component.
+     It tells Spring to automatically detect the class during component scanning, create its object (bean), and manage it inside the IoC container."
+
+     4)"@ComponentScan is an annotation used to tell Spring which packages to scan for classes annotated with @Component and its specialized annotations,
+     so that Spring can automatically detect and register them as beans in the IoC container."
+
+     5)
+
 
 
 
