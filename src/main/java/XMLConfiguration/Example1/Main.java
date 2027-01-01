@@ -38,3 +38,41 @@ public class Main {
 3. FIELD INJECTION:
    Providing the required dependencies directly to the instance variables (fields) of a class using @Autowired.
 */
+
+
+
+// Yes. In Spring XML, when you specify a variable/property name using the <property> tag,
+// Spring automatically calls the corresponding setter method.
+
+/*
+
+<property name="name" value="Tushar"/>
+
+            |
+            |
+           \ /
+
+
+
+           private String name;
+
+      public void setName(String name) {
+         this.name = name;
+}
+
+ */
+
+
+
+/*
+
+<constructor-arg value="Tushar"/>
+
+            |
+            |
+           \ /
+
+      public Student(String name) {
+          this.name = name;
+      }
+ */
