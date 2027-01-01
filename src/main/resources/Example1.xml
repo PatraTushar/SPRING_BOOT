@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Department bean -->
+    <bean id="department"
+          class="XMLConfiguration.Example1.Department">
+
+        <property name="departmentName" value="Java Development"/>
+
+    </bean>
+
+
+    <!-- SalaryAccount bean -->
+    <bean id="salaryAccount"
+          class="XMLConfiguration.Example1.SalaryAccount">
+
+        <property name="basicSalary" value="30000"/>
+        <property name="bonus" value="5000"/>
+
+    </bean>
+
+
+    <!-- Employee bean -->
+    <bean id="employee"
+          class="XMLConfiguration.Example1.Employee"
+          scope="singleton"
+          init-method="init"
+          destroy-method="destroy">
+
+        <!-- Constructor Injection -->
+        <constructor-arg value="101"/>
+        <constructor-arg value="Tushar"/>
+
+        <!-- Setter Injection -->
+        <property name="department" ref="department"/>
+        <property name="salaryAccount" ref="salaryAccount"/>
+
+    </bean>
+
+</beans>

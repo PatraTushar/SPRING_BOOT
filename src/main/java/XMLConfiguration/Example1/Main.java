@@ -1,0 +1,29 @@
+package XMLConfiguration.Example1;
+
+
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        // STEP 1: Create IoC container
+        // Spring reads applicationContext.xml
+        ClassPathXmlApplicationContext context =
+                new ClassPathXmlApplicationContext("Example1.xml");
+
+
+        // STEP 2: Get Employee bean from IoC container
+        Employee emp = context.getBean("employee", Employee.class);
+
+
+        // STEP 3: Call employee method
+        emp.displayEmployee();
+
+
+        // STEP 4: Close IoC container
+        // Spring calls destroy method for singleton beans
+        context.close();
+    }
+}
