@@ -26,7 +26,7 @@ public class Notes {
 Difference between Spring and Spring Boot
 
 1. Configuration (Auto-Configuration)
-In traditional Spring, as developers, we need to configure many things manually, such as creating separate XML configuration files, Specifying Classes (Providing the class name to Spring so it knows which class to use.),
+In traditional Spring, as developers, we need to configure many things manually, such as creating separate XML configuration files, Specifying Classes (giving the name of a class so Spring can identify which class to use.),
 Defining Beans(Creating an object of the specified class and managing that object as a Spring bean inside the IoC container.) This process is time-consuming.
 
 To overcome this problem, Spring Boot provides a feature called Auto-Configuration.

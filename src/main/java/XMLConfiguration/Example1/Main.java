@@ -1,7 +1,6 @@
 package XMLConfiguration.Example1;
 
 
-
 import org.springframework.context.support.ClassPathXmlApplicationContext;
 
 public class Main {
@@ -27,3 +26,15 @@ public class Main {
         context.close();
     }
 }
+
+
+/*
+1. CONSTRUCTOR INJECTION:
+   Providing the required dependencies through the constructor of a class.
+
+2. SETTER INJECTION:
+   Providing the required dependencies through setter methods of a class.
+
+3. FIELD INJECTION:
+   Providing the required dependencies directly to the instance variables (fields) of a class using @Autowired.
+*/
