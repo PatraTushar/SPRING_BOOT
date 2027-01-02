@@ -4,7 +4,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 public class Main {
 
-    // To understand @configuration and @bean
+
 
     public static void main(String[] args) {
 
@@ -45,3 +45,7 @@ public class Main {
         context.close();
     }
 }
+
+
+
+// Q:  understanding @configuration and @bean annotations

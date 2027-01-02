@@ -6,11 +6,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 public class Main {
 
-    // Q. What happens when two @Component classes have the same bean ID in Spring?
-    //Answer:
-    //If two @Component classes have the same bean ID, Spring detects a conflict during component scanning
-    // and throws a ConflictingBeanDefinitionException because two different classes are trying to register
-    // beans with the same name.
+
 
     public static void main(String[] args) {
 
@@ -34,3 +30,10 @@ public class Main {
         context.close();
     }
 }
+
+
+// Q. What happens when two @Component classes have the same bean ID in Spring?
+//Answer:
+//If two @Component classes have the same bean ID, Spring detects a conflict during component scanning
+// and throws a ConflictingBeanDefinitionException because two different classes are trying to register
+// beans with the same name.

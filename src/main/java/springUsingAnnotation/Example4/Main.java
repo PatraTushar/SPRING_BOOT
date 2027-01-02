@@ -5,15 +5,6 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 public class Main {
 
-    // **Q. What happens if two `@Bean` methods have the same bean name in Spring?**
-    //If two `@Bean` methods have the same bean name, a bean definition conflict occurs
-    //- If bean definition overriding is enabled, the second bean definition can replace the first one.
-    //- If bean definition overriding is disabled, Spring throws a bean definition conflict exception during application context initialization.
-
-    //**Note:**
-    //- In standard Spring Framework's `AnnotationConfigApplicationContext`, bean definition overriding is enabled by default.
-    //- In Spring Boot, bean definition overriding is disabled by default.
-
     public static void main(String[] args) {
 
         AnnotationConfigApplicationContext context =
@@ -45,3 +36,17 @@ public class Main {
 
    6. In Spring Boot, bean definition overriding is disabled by default.
 */
+
+
+
+
+
+
+// **Q: What happens if two `@Bean` methods have the same bean name in Spring?**
+//If two `@Bean` methods have the same bean name, a bean definition conflict occurs
+//- If bean definition overriding is enabled, the second bean definition can replace the first one.
+//- If bean definition overriding is disabled, Spring throws a bean definition conflict exception during application context initialization.
+
+//**Note:**
+//- In standard Spring Framework's `AnnotationConfigApplicationContext`, bean definition overriding is enabled by default.
+//- In Spring Boot, bean definition overriding is disabled by default.

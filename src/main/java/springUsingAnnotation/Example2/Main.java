@@ -5,7 +5,7 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 
 public class Main {
 
-    // Understanding @componentScan
+
     public static void main(String[] args) {
 
         // Step 1: Create the Spring IoC Container.
@@ -47,3 +47,6 @@ public class Main {
         context.close();
     }
 }
+
+
+// Q: Understanding @componentScan
