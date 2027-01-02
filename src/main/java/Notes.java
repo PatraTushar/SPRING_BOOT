@@ -133,7 +133,11 @@ With Maven, we just need to go to the Maven Repository website, copy the require
      4)"@ComponentScan is an annotation used to tell Spring which packages to scan for classes annotated with @Component and its specialized annotations,
      so that Spring can automatically detect and register them as beans in the IoC container."
 
-     5)
+     5)"@Autowired is an annotation in Spring used for automatic dependency injection.
+     It tells Spring to find the required bean from the IoC container and inject it into the dependent class."
+
+
+     6)
 
 
 

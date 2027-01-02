@@ -29,3 +29,8 @@ public class Main {
 
 // Q:How does Spring perform dependency injection using annotations?
 // Explain the execution flow of your program using @Component, @ComponentScan, @Configuration, and @Autowired.
+
+
+// Note: "When multiple beans of the same type are available in the IoC container, Spring checks whether the field name matches any bean name.
+// If a matching bean name is found, Spring injects that bean; otherwise, it throws a NoUniqueBeanDefinitionException.
+// We can also resolve this ambiguity by using @Primary or @Qualifier."
