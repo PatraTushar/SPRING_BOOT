@@ -26,8 +26,7 @@ public class MainApp {
 
         // STEP 12: Retrieves the already-created OrderService bean
         // from the IoC container.
-        OrderService order =
-                (OrderService) container.getBean("orderService");
+        OrderService order = (OrderService) container.getBean("orderService");
 
         // STEP 13: Retrieves the injected Bawarchi Restaurant object.
         Restaurant r = order.getRestaurant();

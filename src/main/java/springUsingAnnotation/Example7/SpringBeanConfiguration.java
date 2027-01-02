@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Configuration;
 
 // STEP 2: Spring scans the specified package
 // to identify classes annotated with @Component.
-@ComponentScan("Annotations.Example5")
+@ComponentScan("springUsingAnnotation.Example7")
 public class SpringBeanConfiguration {
 
     // STEP 4: Spring identifies this @Bean method.
