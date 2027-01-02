@@ -137,7 +137,10 @@ With Maven, we just need to go to the Maven Repository website, copy the require
      It tells Spring to find the required bean from the IoC container and inject it into the dependent class."
 
 
-     6)
+     6)"@Qualifier is used along with @Autowired to specify which particular bean should be injected
+      when multiple beans of the same type are available in the Spring IoC container."
+
+
 
 
 
